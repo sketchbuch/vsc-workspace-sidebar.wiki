@@ -3,7 +3,7 @@
 ## MVP
 
 * Add collapse/expand all buttons
-* Check search is working
+* Check search is working - what to do about matches in collapsed trees?
 * Show where selected
 
 ## Next Iteration
