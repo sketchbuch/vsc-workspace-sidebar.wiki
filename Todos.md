@@ -6,8 +6,8 @@
 - [x] Check search is working - what to do about matches in collapsed trees?
 - [x] Show where selected
 - [x] Remove sort from tree view
-- [ ] Check tooltips are correct when swapping icon/item click function and also maybe change webViews.workspace.listItem.iconAlt
-- [ ] Check that treeItemFile has correct data-file
+- [x] Check tooltips are correct when swapping icon/item click function and also maybe change webViews.workspace.listItem.iconAlt
+- [x] Check that treeItemFile has correct data-file
 
 ## Next Iteration (possibly)
 
