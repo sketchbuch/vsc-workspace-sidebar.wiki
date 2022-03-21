@@ -14,6 +14,8 @@
 - [ ] Collapse folders like the file explorer if no files
 - [ ] See if it is possible to alpha sort subs and files on the same level like the first test file tree version did (may not be possible)
 - [ ] Add horizontal scrolling, if needed (after increasing max depth)
+- [ ] Decide if description is required still on tree view
+- [ ] Maybe include the active workspace name on a collapsed folder that contains the current workspace. Currently the tooltip is just the folder name
 
 # Issues
 
