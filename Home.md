@@ -2,7 +2,7 @@
 
 To use a test version:
 
-* Download a zip file from th elinks below
+* Download a zip file from the links below
 * Extract the vsix file from the zip file
 * Unistall VSC Workspace Sidebar from VSCode
 * Install the test version in the extension manager via the menu option to install an extension from a vsix file:
