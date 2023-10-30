@@ -1,6 +1,11 @@
 # Test Versions
 
-To use a test version, download a zip file and extract the vsix file from the zip file and install in the extension manager via the menu option to install an extension from a vsix file:
+To use a test version:
+
+* Download a zip file from th elinks below
+* Extract the vsix file from the zip file
+* Unistall VSC Workspace Sidebar from VSCode
+* Install the test version in the extension manager via the menu option to install an extension from a vsix file:
 
 ![Install VSIX](https://github.com/sketchbuch/vsc-workspace-sidebar/assets/16445037/8680e6bb-76e9-4cca-bf51-99da453a5764)
 
