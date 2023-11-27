@@ -11,6 +11,7 @@ To use a test version:
 
 ## Versions
 
+* 2.0.0-beta-3 [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13478056/vsc-workspace-sidebar-2.0.0-beta-3.zip)
 * 2.0.0-beta-2 [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13374439/vsc-workspace-sidebar-2.0.0-beta-2.zip)
 * 2.0.0-alpha [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13207397/vsc-workspace-sidebar-2.0.0-beta.zip)
 * 1.7.1 [Fix for Windows not showing file icons: ](https://github.com/sketchbuch/vsc-workspace-sidebar/files/12877893/vsc-workspace-sidebar-1.7.1.zip)
