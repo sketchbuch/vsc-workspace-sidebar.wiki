@@ -11,6 +11,8 @@ To use a test version:
 
 ## Versions
 
+
+* 2.0.0-beta-4 [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13614381/vsc-workspace-sidebar-2.0.0-beta-4.zip)
 * 2.0.0-beta-3 [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13478056/vsc-workspace-sidebar-2.0.0-beta-3.zip)
 * 2.0.0-beta-2 [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13374439/vsc-workspace-sidebar-2.0.0-beta-2.zip)
 * 2.0.0-alpha [Multiple root folders](https://github.com/sketchbuch/vsc-workspace-sidebar/files/13207397/vsc-workspace-sidebar-2.0.0-beta.zip)
